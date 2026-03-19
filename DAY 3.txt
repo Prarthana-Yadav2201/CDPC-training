@@ -1,0 +1,102 @@
+if __name__ == '__main__':   //Hacker rank day 1
+    print("Hello, World!")
+
+#!/bin/python3
+
+import math //if - else 
+import os
+import random
+import re
+import sys
+
+
+
+if __name__ == '__main__':
+    n = int(input().strip())
+    if n%2!=0:
+        print("Weird")
+    elif n%2==0 and 2<=n<=5 :
+        print("Not Weird") 
+    elif n%2==0 and 6<=n<=20:
+        print("Weird")
+    elif n%2==0 and n>20:
+        print("Not Weird")
+
+
+if __name__ == '__main__': //basic arithmetic
+    a = int(input())
+    b = int(input())
+    print(a+b)
+    print(a-b)
+    print(a*b)
+
+
+if __name__ == '__main__'://division
+    a = int(input())
+    b = int(input())
+    sum=a//b
+    num=a/b
+    print(sum)
+    print(num)
+
+
+if __name__ == '__main__'://loops
+    n = int(input())
+    for i in range(n):
+        print(i*i)
+
+def add():
+    a=int(input("Enter Value:"))
+    b=int(input("Enter value:"))
+    res=a+b
+    print(res)
+
+if __name__ == '__main__':
+    add()
+o/p:Enter Value:23
+Enter value:43
+66
+
+def add(a,b):
+  res=a+b
+  print(res)
+
+if __name__ == '__main__':
+  a=int(input("Enter Value:"))
+  b=int(input("Enter value:"))
+  add(a,b)
+
+o/p:Enter Value:3
+Enter value:4
+7
+
+
+def add(x,y):
+  res=x+y
+  print(res)
+
+if __name__ == '__main__':
+  a=int(input("Enter Value:"))
+  b=int(input("Enter value:"))
+  add(a,b)
+o/p:Enter Value:32
+Enter value:54
+86
+
+def add(x,y):
+  res=x+y
+  return res
+
+if __name__ == '__main__':
+  a=int(input("Enter Value:"))
+  b=int(input("Enter value:"))
+  res=add(a,b)
+  print(res)
+o/p:Enter Value:23
+Enter value:53
+76
+
+
+
+
+

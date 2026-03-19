@@ -1,0 +1,64 @@
+4) import math
+import os
+import random
+import re
+import sys
+def aVeryBigSum(ar):
+    return sum(ar) # Write your code here
+if __name__ == '__main__':
+    fptr = open(os.environ['OUTPUT_PATH'], 'w')
+    ar_count = int(input().strip())
+    ar = list(map(int, input().rstrip().split()))
+    result = aVeryBigSum(ar)
+    fptr.write(str(result) + '\n')
+    fptr.close()
+
+
+5) import math
+import os
+import random
+import re
+import sys
+def diagonalDifference(arr):
+    n=len(arr)
+    left=0
+    right=0
+    for i in range(n):
+        left+=arr[i][i]
+        right+=arr[i][n-i-1]
+    return abs(left-right)    
+if __name__ == '__main__':
+    fptr = open(os.environ['OUTPUT_PATH'], 'w')
+    n = int(input().strip())
+    arr = []
+    for _ in range(n):
+        arr.append(list(map(int, input().rstrip().split())))
+    result = diagonalDifference(arr)
+    fptr.write(str(result) + '\n')
+    fptr.close()
+
+
+6) import math
+import os
+import random
+import re
+import sys
+def plusMinus(arr):
+    a=0
+    b=0
+    c=0
+    n = len(arr)
+    for num in arr:
+        if num>0:
+            a+=1
+        elif num<0:
+            b+=1
+        elif num==0:
+            c+=1  
+    print(a/n) 
+    print(b/n)
+    print(c/n)               
+  if __name__ == '__main__':
+    n = int(input().strip())
+    arr = list(map(int, input().rstrip().split()))
+    plusMinus(arr)

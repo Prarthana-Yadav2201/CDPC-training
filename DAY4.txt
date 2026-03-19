@@ -1,0 +1,51 @@
+1) def solveMeFirst(a,b):
+    return a+b
+
+num1 = int(input())
+num2 = int(input())
+res = solveMeFirst(num1,num2)
+print(res)
+
+
+2) import math
+import os
+import random
+import re
+import sys
+def simpleArraySum(ar):
+    total = 0
+    for num in ar:
+        total += num
+    return total
+if __name__ == '__main__':
+    fptr = open(os.environ['OUTPUT_PATH'], 'w')
+    ar_count = int(input().strip())
+    ar = list(map(int, input().rstrip().split()))
+    result = simpleArraySum(ar)
+    fptr.write(str(result) + '\n')
+    fptr.close()
+
+
+3)   import math
+import os
+import random
+import re
+import sys
+def compareTriplets(a, b):
+    alice =0
+    bob=0
+    for i in range(3):
+        if a[i]>b[i]:
+            alice+=1
+        elif a[i]<b[i]:
+            bob+=1
+    return[alice,bob]             # Write your code here
+if __name__ == '__main__':
+    fptr = open(os.environ['OUTPUT_PATH'], 'w')
+    a = list(map(int, input().rstrip().split()))
+    b = list(map(int, input().rstrip().split()))
+  result = compareTriplets(a, b)
+    fptr.write(' '.join(map(str, result)))
+    fptr.write('\n')
+    fptr.close()
+
